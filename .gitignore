@@ -6,3 +6,4 @@ package-lock.json
 easytrage-key.pem
 easytrage-cert.pem
 .DS_Store
+config.bat
